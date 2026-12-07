@@ -54,6 +54,9 @@ const Shell = ({ children }) => (
     <div className="gate-card">
       <a className="gate-brand" href="https://www.trynytyhealth.com"><img src="/logo.png" alt="TRYNYTY" /></a>
       {children}
+      <p className="gate-legal">
+        <a href="https://www.trynytyhealth.com/terms">Terms of Service</a> · <a href="https://www.trynytyhealth.com/privacy">Privacy Policy</a>
+      </p>
     </div>
   </div>
 );
