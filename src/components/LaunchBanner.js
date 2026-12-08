@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { AUTH_ON } from '../auth/Gate';
 import { TOOL_NAME } from '../auth/tool';
 
-const WHEN = process.env.REACT_APP_LAUNCH_DATE ? `on ${process.env.REACT_APP_LAUNCH_DATE}` : 'in December';
+const WHEN = process.env.REACT_APP_LAUNCH_DATE ? `on ${process.env.REACT_APP_LAUNCH_DATE}` : 'on December 28';
 const KEY = 'ty_launch_banner_closed';
 // Previews have sign-in on, so ?banner=1 shows the notice there for review.
 const FORCE = typeof window !== 'undefined' && /[?&]banner=1/.test(window.location.search);
