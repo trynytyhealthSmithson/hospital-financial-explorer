@@ -8,7 +8,7 @@ const TOOLS = [['ma-enrollment', 'MA Enrollment Explorer'], ['hospital-financial
 const ROLES = ['Health system or hospital', 'Health plan', 'ACO, IPA or PSHP', 'Physician group', 'Consultant or advisor', 'Investor', 'Other'];
 const TITLES = { signup: 'Join the beta', feedback: 'Send feedback', issue: 'Report a data issue' };
 const INTRO = {
-  signup: 'This tool is free during beta testing. Users who share feedback during the beta get 50% off their first year when it moves to a paid subscription in December.',
+  signup: 'This tool is free during beta testing. Users who share feedback during the beta get 50% off their first year when it moves to a paid subscription on December 28. Feedback sent by December 27 qualifies.',
   feedback: 'What works, what is missing, what would make this worth paying for. Every note is read.',
   issue: 'Tell us what looks wrong. The page you are on is attached automatically, so we can find it.',
 };
